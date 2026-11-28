@@ -2,11 +2,9 @@
 
 ## TheraSync — 60-second demo
 
-Development demo of appointment booking, therapist availability, role-based dashboards, and email notifications. TheraSync is not currently deployed.
+A narrated walkthrough of therapist availability, booking for a child, confirming with a video link, the chat assistant, and admin verification. Recorded on a local run with fictional sample data; TheraSync is not currently deployed.
 
-
-
-https://github.com/user-attachments/assets/ad734257-3aa1-40c4-9f8a-e9261b54701f
+[![Watch the 60-second TheraSync demo](https://raw.githubusercontent.com/fatinm1/portfolio/master/public/demos/therasync-poster.jpg)](https://fatin.dev/demos/therasync-demo.mp4)
 
 
 ## Table of Contents
